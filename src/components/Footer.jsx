@@ -84,6 +84,10 @@ export default function Footer() {
               onMouseEnter={e => e.currentTarget.style.color = '#ffffff'}
               onMouseLeave={e => e.currentTarget.style.color = 'rgba(255,255,255,0.45)'}
             >{t.footer.privacy}</a>
+            <a href="https://en.aim-vns.com" style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.45)', transition: 'color 0.2s' }}
+              onMouseEnter={e => e.currentTarget.style.color = '#ffffff'}
+              onMouseLeave={e => e.currentTarget.style.color = 'rgba(255,255,255,0.45)'}
+            >AI visibility by AI'm by VNS</a>
             <span style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.45)' }}>
               <a href={config.langIT} style={{ color: 'rgba(255,255,255,0.45)', transition: 'color 0.2s' }}
                 onMouseEnter={e => e.currentTarget.style.color = '#ffffff'}
