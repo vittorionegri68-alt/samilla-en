@@ -1,4 +1,4 @@
-# Samilla Loft — Sito Web
+# Samilla Loft: Sito Web
 
 Sito React/Vite per Samilla Loft, Rimini. Design Style 13 — Azure Lido.
 Gestito da Lucea Collection per Romagna Affitti Brevi.

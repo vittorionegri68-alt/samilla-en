@@ -1,4 +1,4 @@
-# AI Agent Permissions — Samilla Loft
+# AI Agent Permissions: Samilla Loft
 
 User-agent: *
 Allow: /

@@ -1,4 +1,4 @@
-// struttura.js — Samilla Loft — IT + EN
+// struttura.js: Samilla Loft, IT + EN
 // Da importare in strutture-Rab.js quando il sito è live
 
 export const struttura_IT = {

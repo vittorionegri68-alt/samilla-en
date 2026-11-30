@@ -77,7 +77,7 @@ export default function Footer() {
       <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', padding: '20px 24px' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12 }}>
           <span style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.45)' }}>
-            © {year} {config.propertyName} — Lucea Collection. {t.footer.legal}
+            © {year} {config.propertyName}, Lucea Collection. {t.footer.legal}
           </span>
           <div style={{ display: 'flex', gap: 20, alignItems: 'center' }}>
             <a href="/privacy.html" style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.45)', transition: 'color 0.2s' }}
