@@ -1,13 +1,13 @@
 # Samilla Loft: Sito Web
 
-Sito React/Vite per Samilla Loft, Rimini. Design Style 13 — Azure Lido.
+Sito React/Vite per Samilla Loft, Rimini. Design Style 13: Azure Lido.
 Gestito da Lucea Collection per Romagna Affitti Brevi.
 
 ## Struttura
 
 ```
-samilla-loft-it/   IT — samilla.romagna-affitti-brevi.it
-samilla-loft-en/   EN — samilla.romagna-short-stay.com
+samilla-loft-it/   IT: samilla.romagna-affitti-brevi.it
+samilla-loft-en/   EN: samilla.romagna-short-stay.com
 ```
 
 ## Avvio locale
@@ -40,7 +40,7 @@ npm run dev
 
 - Style 13 Azure Lido: navy #1a3a5c, gold #a0782a, clip-path onda tra sezioni
 - Nessuna foto host (struttura nuova, Anna e Cesare come host)
-- Sezione Testimonials: "struttura nuova" — aggiornare quando arrivano le prime recensioni
+- Sezione Testimonials: "struttura nuova", aggiornare quando arrivano le prime recensioni
 - Foto appartamento: 12 immagini da Airbnb CDN
 
 ## Romagna Affitti Brevi
