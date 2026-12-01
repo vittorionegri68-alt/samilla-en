@@ -62,7 +62,7 @@ export default function Apartment() {
             }}>
               <span>{s.icon}</span> {s.val}
             </div>
-          ))}
+         ))}
         </div>
 
         {/* Gallery */}
@@ -91,16 +91,16 @@ export default function Apartment() {
               <img key={i} src={img} alt={`thumb ${i+1}`} loading="lazy" onClick={() => setActive(i)}
                 style={{
                   width: 80, height: 56, objectFit: 'cover', borderRadius: 6, cursor: 'pointer', flexShrink: 0,
-                  border: i === active ? '2px solid #a0782a' : '2px solid transparent',
-                  opacity: i === active ? 1 : 0.7, transition: 'all 0.2s',
+                  border: i === active ? '2px solid #a0782a': '2px solid transparent',
+                  opacity: i === active ? 1: 0.7, transition: 'all 0.2s',
                 }}
               />
-            ))}
+           ))}
           </div>
         </div>
       </div>
 
-      {/* Amenities su navy — clip-path onda */}
+      {/* Amenities su navy: clip-path onda */}
       <div style={{
         background: '#1a3a5c',
         clipPath: 'polygon(0 6%, 100% 0, 100% 100%, 0 100%)',
@@ -123,7 +123,7 @@ export default function Apartment() {
                   <div style={{ fontSize: '0.8rem', color: 'rgba(255,255,255,0.6)', lineHeight: 1.6 }}>{item.desc}</div>
                 </div>
               </div>
-            ))}
+           ))}
           </div>
           <div className="reveal" style={{ textAlign: 'center', marginTop: 48 }}>
             <a href={config.airbnbUrl} target="_blank" rel="noopener noreferrer" style={{
@@ -137,5 +137,5 @@ export default function Apartment() {
         </div>
       </div>
     </section>
-  );
+ );
 }

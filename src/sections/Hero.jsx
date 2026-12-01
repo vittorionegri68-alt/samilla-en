@@ -71,13 +71,13 @@ export default function Hero() {
                 <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.8rem', fontWeight: 500, color: '#1a3a5c', lineHeight: 1 }}>{s.val}</div>
                 <div style={{ fontSize: '0.72rem', color: '#9a8f84', marginTop: 4, fontWeight: 400, letterSpacing: '0.06em' }}>{s.label}</div>
               </div>
-            ))}
+           ))}
           </div>
         </div>
       </div>
 
       <div style={{ position: 'relative', minHeight: '100vh', overflow: 'hidden' }} className="reveal">
-        <img src={IMG_HERO} alt="Samilla Loft Rimini — sea view" loading="eager" style={{
+        <img src={IMG_HERO} alt="Samilla Loft Rimini, sea view" loading="eager" style={{
           position: 'absolute', inset: 0, width: '100%', height: '100%',
           objectFit: 'cover', objectPosition: 'center',
         }} />
@@ -98,10 +98,10 @@ export default function Hero() {
 
       <style>{`
         @media (max-width: 900px) {
-          .split-grid { grid-template-columns: 1fr !important; }
-          .split-grid > div:last-child { min-height: 60vw !important; }
+.split-grid { grid-template-columns: 1fr !important; }
+.split-grid > div:last-child { min-height: 60vw !important; }
         }
       `}</style>
     </section>
-  );
+ );
 }

@@ -41,7 +41,7 @@
       {
         "icon": "🚴",
         "titolo": "Bikes included",
-        "desc": "Explore Rimini by bike — two bicycles available"
+        "desc": "Explore Rimini by bike, two bicycles available"
       },
       {
         "icon": "❄️",
@@ -51,7 +51,7 @@
       {
         "icon": "📶",
         "titolo": "Fast Wi-Fi",
-        "desc": "Fibre connection included — ideal for remote working"
+        "desc": "Fibre connection included, ideal for remote working"
       },
       {
         "icon": "🍽️",
@@ -81,11 +81,11 @@
     "cards": [
       {
         "titolo": "The beach at your doorstep",
-        "desc": "Samilla Loft is 2 minutes' walk from the beach. Wake up, grab the bikes and reach the sea — the perfect day starts like this."
+        "desc": "Samilla Loft is 2 minutes' walk from the beach. Wake up, grab the bikes and reach the sea: the perfect day starts like this."
       },
       {
         "titolo": "Rimini beyond the Riviera",
-        "desc": "Minutes from the loft you'll find the Tempio Malatestiano, the Arch of Augustus and Piazza Cavour — two thousand years of history within cycling distance."
+        "desc": "Minutes from the loft you'll find the Tempio Malatestiano, the Arch of Augustus and Piazza Cavour: two thousand years of history within cycling distance."
       },
       {
         "titolo": "Romagna on a plate",
@@ -129,13 +129,13 @@
         "nome": "Claudia",
         "luogo": "Nettuno, Italy",
         "stelle": 5,
-        "testo": "Very clean apartment, fully equipped with everything you need (kitchen utensils, large TV, drying rack...). The location is excellent for getting around on foot — it's about 10 minutes' walk from the train station and faces directly onto the main promenade of Rimini Marina, full of bars and restaurants. The host was always very kind and ready to answer any question or need throughout the stay. 🔝 🔝 🔝"
+        "testo": "Very clean apartment, fully equipped with everything you need (kitchen utensils, large TV, drying rack...). The location is excellent for getting around on foot: it's about 10 minutes' walk from the train station and faces directly onto the main promenade of Rimini Marina, full of bars and restaurants. The host was always very kind and ready to answer any question or need throughout the stay. 🔝 🔝 🔝"
       },
       {
         "nome": "Iva",
         "luogo": "Zagreb, Croatia",
         "stelle": 5,
-        "testo": "Fantastic apartment on the main street, with many bars and restaurants, very close to the beach. The host thought of everything — he even left us toothbrushes and wine. We would definitely come back..."
+        "testo": "Fantastic apartment on the main street, with many bars and restaurants, very close to the beach. The host thought of everything: he even left us toothbrushes and wine. We would definitely come back..."
       },
       {
         "nome": "Mattia",
@@ -186,8 +186,8 @@
   "host": {
     "label": "Your Hosts",
     "titolo": "Anna and Cesare",
-    "nome": "Anna and Cesare — Lucea Collection",
-    "bio": "We are Anna and Cesare, the founders of Lucea Collection. We carefully manage a selection of holiday apartments in Romagna, each chosen for its location, comfort and authenticity. For us every guest is unique, and our goal is for you to feel at home — or better still, even more comfortable.",
+    "nome": "Anna and Cesare, Lucea Collection",
+    "bio": "We are Anna and Cesare, the founders of Lucea Collection. We carefully manage a selection of holiday apartments in Romagna, each chosen for its location, comfort and authenticity. For us every guest is unique, and our goal is for you to feel at home, or better still, even more comfortable.",
     "badge": "Superhost",
     "stats": [
       {
